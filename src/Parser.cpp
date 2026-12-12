@@ -38,7 +38,7 @@ Parser::declareVariableEx(
 	finalizeDeclaration(
 		pos,
 		variable,
-		itemKind == ModuleItemKind_Variable ? name : NULL
+		itemKind == ModuleItemKind_Variable ? name : sl::g_nullStringRef
 	);
 
 	return variable;
